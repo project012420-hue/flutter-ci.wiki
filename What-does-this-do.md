@@ -1,0 +1,1 @@
+This project is a test cicd for flutter flavour creation. This repo uses free tools and simple methods to automate flutter flavour creation and building apps. The next step is to upload the build into playstore 
